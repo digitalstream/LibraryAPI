@@ -51,14 +51,13 @@ The media library is organised by folders:
 
 Example:
 
-```text
 Music/
-  Artists/
-    David Gray/
-  Rock/
-    1990s/
-  Playlists/
-    Kiwi/
+Artists/
+David Gray/
+Rock/
+1990s/
+Playlists/
+Kiwi/
 
 This structure is reflected directly in the API for browsing.
 
@@ -119,17 +118,17 @@ GET /genres
 
 Example Response
 {
-  "trackId": 212,
-  "filePath": "Rock\\1990s\\Blink 182 - All The Small Things_normalized.mp3",
-  "artist": "Blink-182",
-  "title": "All The Small Things",
-  "album": "Enema of the State",
-  "year": 1999,
-  "durationSeconds": 171,
-  "sourceGroup": "Rock",
-  "sourceSubGroup": "1990s",
-  "thumbnailUrl": "/tracks/212/thumbnail",
-  "genres": ["Rock"]
+"trackId": 212,
+"filePath": "Rock\\1990s\\Blink 182 - All The Small Things_normalized.mp3",
+"artist": "Blink-182",
+"title": "All The Small Things",
+"album": "Enema of the State",
+"year": 1999,
+"durationSeconds": 171,
+"sourceGroup": "Rock",
+"sourceSubGroup": "1990s",
+"thumbnailUrl": "/tracks/212/thumbnail",
+"genres": ["Rock"]
 }
 Artwork Strategy
 
@@ -162,7 +161,7 @@ appsettings.example.json → appsettings.json
 Update the connection string:
 
 "ConnectionStrings": {
-  "MusicLibrary": "Server=YOUR_SERVER,PORT;Database=MusicLibrary;User Id=YOUR_USER;Password=YOUR_PASSWORD;TrustServerCertificate=True"
+"MusicLibrary": "Server=YOUR_SERVER,PORT;Database=MusicLibrary;User Id=YOUR_USER;Password=YOUR_PASSWORD;TrustServerCertificate=True"
 }
 Running Locally
 dotnet restore
@@ -197,4 +196,3 @@ Docker support
 Author
 
 Built as part of a self-hosted media platform and portfolio project.
-```
