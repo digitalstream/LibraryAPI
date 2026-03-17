@@ -1,0 +1,73 @@
+
+
+@baseUrl = http://localhost:5010
+
+GET {{baseUrl}}/test
+Accept: application/json
+
+### Get all tracks
+GET {{baseUrl}}/tracks
+
+### One track by id
+GET {{baseUrl}}/tracks/1
+Accept: application/json
+
+### One track by id
+GET {{baseUrl}}/tracks/1/thumbnail
+Accept: application/json
+
+### Tracks by year
+GET {{baseUrl}}/tracks/byyear/1999
+Accept: application/json
+
+### Tracks by source group
+GET {{baseUrl}}/tracks/bygroup/playlists
+Accept: application/json
+
+### Tracks by group and subgroup
+GET {{baseUrl}}/tracks/bygroup/playlists/smooth
+Accept: application/json
+
+### Search by artist
+GET {{baseUrl}}/tracks/search?artist=Elvis
+Accept: application/json
+
+### Search by title
+GET {{baseUrl}}/tracks/search?title=Disappear
+Accept: application/json
+
+### Search by artist and title
+GET {{baseUrl}}/tracks/search?artist=Crash&album=God
+Accept: application/json
+
+### Get all genres
+GET {{baseUrl}}/genres
+Accept: application/json
+
+### Tracks by genre
+GET {{baseUrl}}/tracks/bygenre/Rock
+Accept: application/json
+
+### Search by genre
+GET {{baseUrl}}/tracks/search?genre=Rock
+Accept: application/json
+
+### Search by year
+GET {{baseUrl}}/tracks/search?year=1999
+Accept: application/json
+
+### Search by group
+GET {{baseUrl}}/tracks/search?group=Rock
+Accept: application/json
+
+### Search by group and subgroup
+GET {{baseUrl}}/tracks/search?group=Rock&subgroup=1990s
+Accept: application/json
+
+### Search by artist and genre
+GET {{baseUrl}}/tracks/search?artist=Blink&genre=Rock
+Accept: application/json
+
+### Search by genre and year
+GET {{baseUrl}}/tracks/search?genre=Rock&year=1999
+Accept: application/json
